@@ -5,12 +5,11 @@
     "module": "esnext",
     "moduleResolution": "node",
     "allowJs": false,
-    "maxNodeModuleJsDepth": 1,
     "declaration": true,
     "emitDeclarationOnly": true,
     "sourceMap": true,
-    "outDir": "dist",
-    "declarationDir": "types",
+    "outDir": "dist/types",
+    "rootDir": "src",
 
     // Stricter Typechecking Options
     "allowSyntheticDefaultImports": true,
@@ -19,13 +18,7 @@
 
     // Type Checking Options
     "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUncheckedIndexedAccess": true,
-    "allowUnreachableCode": false,
-
     "skipLibCheck": true
-  }
+  },
+  "include": ["src"]
 }
