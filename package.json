@@ -1,0 +1,20 @@
+{
+  "name": "react-component-library",
+  "version": "0.0.1",
+  "description": "This is react component library",
+  "main": "index.js",
+  "scripts": {},
+  "homepage": "https://github.com/timDeHof/react-component-library#readme",
+  "bugs": {
+    "url": "https://github.com/timDeHof/react-component-library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/timDeHof/react-component-library.git"
+  },
+  "author": "Tim DeHof",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
